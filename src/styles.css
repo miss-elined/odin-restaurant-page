@@ -1,0 +1,173 @@
+@import url(https://fonts.googleapis.com/css2?family=BBH+Bartle&family=Jost:ital,wght@0,100..900;1,100..900&display=swap);
+
+:root {
+  --card-height: 300px;
+  --card-width: 400px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  font-family: "Jost", sans-serif;
+}
+
+header,
+footer {
+  padding: 1rem;
+  display: flex;
+  justify-content: center;
+  background-color: gainsboro;
+}
+
+header > nav > button {
+  padding: 0.5rem 1rem;
+  margin: 0 0.3rem;
+  border: none;
+  border-radius: 0.3rem;
+  background-color: white;
+  font-family: "BBH Bartle";
+  color: rgb(150, 150, 150);
+  transition: background-color 0.2s, color 0.2s;
+  cursor: pointer;
+}
+
+header > nav > button:hover {
+  color: rgb(140, 140, 140);
+  background-color: rgb(245, 245, 245);
+}
+
+#content {
+  flex: 1;
+  width: 100%;
+}
+
+.home {
+  background-image: url(1.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+.menu-container {
+  margin: 1rem 3rem 3rem 3rem;
+  display: grid;
+  grid: var(--card-height) / repeat(auto-fit, minmax(var(--card-width), 1fr));
+  gap: 1rem;
+}
+
+.menu-card {
+  display: flex;
+  background-color: gainsboro;
+  border-radius: 0.3rem;
+  overflow: hidden;
+  box-shadow: 0px 0px 3px rgba(3, 7, 18, 0.01),
+    1px 1px 10px rgba(3, 7, 18, 0.01), 2px 2px 23px rgba(3, 7, 18, 0.01),
+    3px 3px 40px rgba(3, 7, 18, 0.02), 4px 4px 63px rgba(3, 7, 18, 0.03),
+    6px 6px 91px rgba(3, 7, 18, 0.03);
+}
+
+.menu-card > img {
+  height: var(--card-height);
+  width: calc(var(--card-width) / 5);
+  object-fit: cover;
+  border-right: 5px solid white;
+}
+
+.menu-card > div {
+  display: flex;
+  flex-direction: column;
+  margin: 1.2rem;
+  flex: 1;
+}
+
+.menu-card > div > span {
+  align-self: flex-end;
+  justify-self: flex-end;
+  font-weight: bold;
+  color: rgb(150, 150, 150);
+  background-color: rgb(245, 245, 245);
+  margin: auto 0 0 0;
+  padding: 0.3rem 0.6rem;
+  border-radius: 0.3rem;
+  box-shadow: 0px 0px 3px rgba(3, 7, 18, 0.01),
+    1px 1px 10px rgba(3, 7, 18, 0.01), 2px 2px 23px rgba(3, 7, 18, 0.01),
+    3px 3px 40px rgba(3, 7, 18, 0.02), 4px 4px 63px rgba(3, 7, 18, 0.03),
+    6px 6px 91px rgba(3, 7, 18, 0.03);
+}
+
+.about {
+  display: flex;
+  flex-direction: column;
+}
+
+.about > img {
+  width: 100%;
+  object-fit: cover;
+  justify-self: flex-end;
+  margin-top: auto;
+}
+
+.about > p {
+  margin: 0 0 2rem 3rem;
+  width: 600px;
+}
+
+h1 {
+  padding: 1rem 0rem;
+  margin: 1rem 0rem 0rem 3rem;
+  font-family: "BBH Bartle";
+  letter-spacing: 0.3rem;
+  font-size: 60pt;
+  color: rgb(150, 150, 150);
+  animation: titleIn 0.5s ease-in-out;
+}
+
+@keyframes titleIn {
+  from {
+    color: gainsboro;
+  }
+  to {
+    color: rgb(150, 150, 150);
+  }
+}
+
+.desc {
+  width: 30%;
+  margin: 0rem 3rem;
+  padding: 1rem 3rem;
+  background-color: rgb(220, 220, 220, 0.7);
+  border-radius: 0.3rem;
+  font-family: "Jost", sans-serif;
+  box-shadow: 0px 0px 3px rgba(3, 7, 18, 0.01),
+    1px 1px 10px rgba(3, 7, 18, 0.01), 2px 2px 23px rgba(3, 7, 18, 0.01),
+    3px 3px 40px rgba(3, 7, 18, 0.02), 4px 4px 63px rgba(3, 7, 18, 0.03),
+    6px 6px 91px rgba(3, 7, 18, 0.03);
+}
+
+.desc > p {
+  margin: 1rem 0;
+  opacity: 1;
+}
+
+a {
+  color: rgb(90, 90, 90);
+  text-decoration: none;
+}
+
+a:hover {
+  color: rgb(160, 160, 160);
+}
+
+::selection {
+  background-color: black;
+  color: white;
+}
